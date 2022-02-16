@@ -15,7 +15,7 @@ Welcome to the QR-Game wiki!
 
 ## Project Milestones
 ### Part 1
-
+<a href="https://github.com/CMPUT301W22T15/QR-Game/blob/main/doc/team.txt"> Team</a>
 ### Part 2
 > * [Object-Oriented-Analysis](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Object-Oriented-Analysis)
 > * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Storyboard)
