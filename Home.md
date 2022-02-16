@@ -12,6 +12,10 @@ Welcome to the QR-Game wiki!
 |Emily Li|	zhuoyi|
 |Truong-Giang Pham|	truonggi|
 
+## Meeting Minutes
+> * [2022-02-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-08)
+> * [2022-02-15](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-15)
+
 
 ## Project Milestones
 ### Part 1
