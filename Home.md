@@ -1,6 +1,6 @@
 Welcome to the QR-Game wiki!
 
-# Members
+## Members
 |**Name**    |**CCID**|
 |------------|--------|
 |Sukhyun Byun|sukhyun|
@@ -11,14 +11,14 @@ Welcome to the QR-Game wiki!
 |Truong-Giang Pham|	truonggi|
 
 
-# Project Milestones
-## Part 1
+## Project Milestones
+### Part 1
 
-## Part 2
+### Part 2
 > * Object-Oriented-Analysis
 > * Storyboard
 > * Backlog
 
-## Part 3
+### Part 3
 
-# Misc
+## Misc
