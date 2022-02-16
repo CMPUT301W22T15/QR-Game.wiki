@@ -6,12 +6,11 @@ Welcome to the QR-Game wiki!
 
 # Project Milestones
 ## Part 1
+
+## Part 2
 > * Object-Oriented-Analysis
 > * Storyboard
 > * Backlog
-
-
-## Part 2
 
 ## Part 3
 
