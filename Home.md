@@ -1,11 +1,13 @@
 Welcome to the QR-Game wiki!
 
+<a href="https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439"> Project Problem Description [eClass]</a>
+
 ## Members
 |**Name**    |**CCID**|
 |------------|--------|
 |Sukhyun Byun|sukhyun|
 |Ajiitesh Gupta|ajiitesh|
-|	     |macedote|
+|Manuel Macedo Teran	     |macedote|
 |Navdeep Singh|	navdeep5|
 |Emily Li|	zhuoyi|
 |Truong-Giang Pham|	truonggi|
