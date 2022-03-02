@@ -15,6 +15,7 @@ Welcome to the QR-Game wiki!
 ## Meeting Minutes
 > * [2022-02-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-08)
 > * [2022-02-15](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-15)
+> * [2022-02-21](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-02-21-planning-phase)
 
 
 ## Project Milestones
