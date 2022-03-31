@@ -30,4 +30,8 @@ Welcome to the QR-Game wiki!
 
 ### Part 3
 
+
+##Test Log
+
+
 ## Misc
