@@ -32,6 +32,6 @@ Welcome to the QR-Game wiki!
 
 
 ## Test Log
-
+> * [2022-03-30](https://github.com/CMPUT301W22T15/QR-Game/wiki/2022_03_30)
 
 ## Misc
