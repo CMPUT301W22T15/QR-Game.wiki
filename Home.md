@@ -59,6 +59,7 @@
 > * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/blob/main/Storyboard/Storyboard_20220212.pdf)
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Backlog)
 > * [Test Cases](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Test-Cases)
+> * [Java Docs](https://github.com/CMPUT301W22T15/QR-Game/tree/main/javadoc)
 > * Demo during lab session
 
 
