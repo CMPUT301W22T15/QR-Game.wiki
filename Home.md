@@ -1,6 +1,6 @@
 Welcome to the QR-Game wiki!
 
-<a href="https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439"> Project Problem Description [eClass]</a>
+[Project Problem Description](https://github.com/CMPUT301W22T15/QR-Game/wiki/Project-Problem-Description-(Copy-from-eclass))
 
 ## Members
 |**Name**    |**CCID**|
