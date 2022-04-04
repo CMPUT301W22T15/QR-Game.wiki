@@ -1,6 +1,13 @@
-Welcome to the QR-Game wiki!
+***
 
-[Project Problem Description](https://github.com/CMPUT301W22T15/QR-Game/wiki/Project-Problem-Description-(Copy-from-eclass))
+# Welcome to the QR-Game wiki!
+
+
+***
+
+
+## Project Problem
+> [Project Problem Description](https://github.com/CMPUT301W22T15/QR-Game/wiki/Project-Problem-Description-(Copy-from-eclass))
 
 ## Members
 |**Name**    |**CCID**|
