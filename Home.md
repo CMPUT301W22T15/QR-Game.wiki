@@ -10,14 +10,7 @@
 > [Project Problem Description](https://github.com/CMPUT301W22T15/QR-Game/wiki/Project-Problem-Description-(Copy-from-eclass))
 
 ## Members
-|**Name**    |**CCID**|
-|------------|--------|
-|Sukhyun Byun|sukhyun|
-|Ajiitesh Gupta|ajiitesh|
-|Manuel Macedo Teran	     |macedote|
-|Navdeep Singh|	navdeep5|
-|Emily Li|	zhuoyi|
-|Truong-Giang Pham|	truonggi|
+> * [Team Members]((https://github.com/CMPUT301W22T15/QR-Game/wiki/Team-Members)
 
 ## Meeting Minutes
 > * [2022-02-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-08)
