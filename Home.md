@@ -57,3 +57,4 @@
 
 
 ## Misc
+> [README](https://github.com/CMPUT301W22T15/QR-Game/blob/main/README.md)
