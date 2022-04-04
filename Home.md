@@ -35,12 +35,13 @@
 
 ## Project Milestones
 ### Part 1
-> * <a href="https://github.com/CMPUT301W22T15/QR-Game/blob/main/doc/team.txt"> Team</a>
+> * [Team](https://github.com/CMPUT301W22T15/QR-Game/blob/main/doc/team.txt)
+
 ### Part 2
 > * [Object-Oriented-Analysis](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Object-Oriented-Analysis)
 > * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Storyboard)
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Backlog)
-
+> * [Project Progress](https://github.com/CMPUT301W22T15/QR-Game/wiki/Preparation)
 
 ### Part 3
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-3-Backlog)
