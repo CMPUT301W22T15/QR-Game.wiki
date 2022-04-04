@@ -15,7 +15,7 @@
 ## Meeting Minutes
 > * [2022-02-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-08)
 > * [2022-02-15](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-15)
-> * [2022-02-21](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-21-planning-phase)
+> * [2022-02-21](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-02-21)
 > * [2022-03-01](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-03-01)
 > * [2022-03-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-03-08)
 > * [2022-03-14](Meeting-2022-03-14)
