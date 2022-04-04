@@ -34,12 +34,13 @@ Welcome to the QR-Game wiki!
 > * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Storyboard)
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Backlog)
 
+
 ### Part 3
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-3-Backlog)
+> * [Project Progress](https://github.com/CMPUT301W22T15/QR-Game/wiki/Half-way-CheckPoint)
 
 
 ### Part 4
-
 > * [QR-Game Prototype Code](https://github.com/CMPUT301W22T15/QR-Game/tree/main/QRGameTeam15)
 > * [Final UML](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-UML)
 > * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/blob/main/Storyboard/QR_Game_StoryBoard.pdf)
