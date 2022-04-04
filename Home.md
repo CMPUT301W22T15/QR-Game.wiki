@@ -42,6 +42,7 @@ Welcome to the QR-Game wiki!
 
 > * [QR-Game Prototype Code](https://github.com/CMPUT301W22T15/QR-Game/tree/main/QRGameTeam15)
 > * [Final UML](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-UML)
+> * [Storyboard](https://github.com/CMPUT301W22T15/QR-Game/blob/main/Storyboard/QR_Game_StoryBoard.pdf)
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Backlog)
 > * [Test Cases](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Test-Cases)
 > * Demo during lab session
