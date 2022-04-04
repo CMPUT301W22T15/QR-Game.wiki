@@ -60,7 +60,7 @@
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Backlog)
 > * [Test Cases](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Test-Cases)
 > * [Java Docs](https://github.com/CMPUT301W22T15/QR-Game/tree/main/javadoc)
-> * [Demo]
+> * [Demo](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Demo)
 
 
 ## Misc
