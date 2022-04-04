@@ -20,6 +20,12 @@ Welcome to the QR-Game wiki!
 > * [2022-03-08](https://github.com/CMPUT301W22T15/QR-Game/wiki/Meeting-2022-03-08)
 
 
+## Test Log
+> * [2022-03-30](https://github.com/CMPUT301W22T15/QR-Game/wiki/2022_03_30)
+> * [2022-04-02](https://github.com/CMPUT301W22T15/QR-Game/wiki/2022_04_02)
+> * [2022-04-03](https://github.com/CMPUT301W22T15/QR-Game/wiki/2022_04_03)
+
+
 ## Project Milestones
 ### Part 1
 > * <a href="https://github.com/CMPUT301W22T15/QR-Game/blob/main/doc/team.txt"> Team</a>
@@ -31,7 +37,5 @@ Welcome to the QR-Game wiki!
 ### Part 3
 
 
-## Test Log
-> * [2022-03-30](https://github.com/CMPUT301W22T15/QR-Game/wiki/2022_03_30)
 
 ## Misc
