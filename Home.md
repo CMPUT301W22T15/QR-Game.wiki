@@ -35,6 +35,15 @@ Welcome to the QR-Game wiki!
 > * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-2---Backlog)
 
 ### Part 3
+> * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-3-Backlog)
+
+
+### Part 4
+
+> * [QR-Game Prototype Code](https://github.com/CMPUT301W22T15/QR-Game/tree/main/QRGameTeam15)
+> * [Final UML](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-UML)
+> * [Backlog](https://github.com/CMPUT301W22T15/QR-Game/wiki/Part-4-Backlog)
+
 
 
 
