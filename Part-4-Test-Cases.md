@@ -1,4 +1,4 @@
-## [Javadoc](**addLinkHere*)
+## [Javadoc](https://github.com/CMPUT301W22T15/QR-Game/tree/main/javadoc)
 
 ## [Intent Testing](https://github.com/CMPUT301W22T15/QR-Game/tree/main/QRGameTeam15/app/src/androidTest/java/com/example/qrgameteam15)
 
